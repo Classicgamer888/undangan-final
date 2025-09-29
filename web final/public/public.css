@@ -1,0 +1,357 @@
+/* File: public/public.css */
+/* ========================================================================= */
+/* General Styling */
+/* ========================================================================= */
+body {
+    background-color: #ff0000; /* Merah utama */
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ========================================================================= */
+/* Container */
+/* ========================================================================= */
+.container {
+    max-width: 900px;
+    margin: 15px auto;
+    padding: 15px;
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparan untuk kontras */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+/* ========================================================================= */
+/* Section Separator */
+/* ========================================================================= */
+section {
+    position: relative;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+section:not(:first-child)::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(to right, transparent, #ffcc00, transparent); /* Garis kuning dekoratif */
+    border-radius: 2px;
+}
+
+/* ========================================================================= */
+/* Typography */
+/* ========================================================================= */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 1.8em;
+}
+
+h2 {
+    font-size: 1.4em;
+}
+
+p {
+    font-size: 0.95em;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.info {
+    margin-bottom: 15px;
+    padding: 8px 0;
+}
+
+ul, dl {
+    max-width: 90%;
+    margin: 10px auto;
+    text-align: left;
+}
+
+ul li, dl dt, dl dd {
+    margin-bottom: 8px;
+}
+
+dl dt {
+    font-weight: bold;
+    color: #ffcc00; /* Kuning untuk kontras */
+}
+
+dl dd {
+    margin-left: 15px;
+}
+
+/* ========================================================================= */
+/* Buttons */
+/* ========================================================================= */
+.button {
+    display: block;
+    background-color: #ffffff;
+    color: #ff0000;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    max-width: 180px;
+    margin: 15px auto;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* ========================================================================= */
+/* Galeri */
+/* ========================================================================= */
+.galeri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.galeri-grid img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.galeri-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* ========================================================================= */
+/* Timer */
+/* ========================================================================= */
+#timer {
+    text-align: center;
+    font-size: 1.1em;
+    margin: 15px 0;
+}
+
+#timer span {
+    display: inline-block;
+    margin: 0 6px;
+    background-color: #cc0000; /* Merah gelap */
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================================================= */
+/* Maps */
+/* ========================================================================= */
+#maps iframe {
+    width: 100%;
+    height: 250px;
+    border-radius: 6px;
+    margin-top: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================================================================= */
+/* Speaker List */
+/* ========================================================================= */
+.speaker-list {
+    max-width: 90%;
+    margin: 15px auto;
+}
+
+.speaker {
+    margin-bottom: 15px;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.speaker h3 {
+    font-size: 1.1em;
+    margin-bottom: 8px;
+    color: #ffcc00;
+}
+
+.speaker p {
+    font-size: 0.9em;
+    text-align: left;
+}
+
+/* ========================================================================= */
+/* Kepanjangan */
+/* ========================================================================= */
+.kepanjangan {
+    font-size: 1em;
+    color: #ffcc00;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* ========================================================================= */
+/* Footer */
+/* ========================================================================= */
+#footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+#footer a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+#footer a:hover {
+    color: #ffe066;
+    text-decoration: underline;
+}
+
+/* ========================================================================= */
+/* Form Styling */
+/* ========================================================================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+input {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 0.9em;
+    transition: border 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #ffcc00;
+}
+
+button {
+    padding: 10px;
+    background-color: #ffffff;
+    color: #ff0000;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* ========================================================================= */
+/* Responsive Design for Mobile */
+/* ========================================================================= */
+@media (max-width: 600px) {
+    .container {
+        margin: 8px;
+        padding: 12px;
+    }
+
+    section:not(:first-child)::before {
+        width: 80%; /* Lebih lebar untuk mobile agar tetap terlihat */
+        height: 2px; /* Sedikit lebih tipis untuk mobile */
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    h2 {
+        font-size: 1.2em;
+    }
+
+    p, .info {
+        font-size: 0.85em;
+        padding: 4px 0;
+    }
+
+    .galeri-grid {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 8px;
+    }
+
+    .galeri-grid img {
+        height: 100px;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    #timer {
+        font-size: 0.9em;
+    }
+
+    #timer span {
+        margin: 0 4px;
+        padding: 5px 8px;
+    }
+
+    #maps iframe {
+        height: 180px;
+    }
+
+    .speaker h3 {
+        font-size: 1em;
+    }
+
+    .speaker p {
+        font-size: 0.85em;
+    }
+
+    ul, dl {
+        margin: 8px;
+    }
+
+    form {
+        max-width: 100%;
+    }
+
+    input, button {
+        padding: 8px;
+        font-size: 0.85em;
+    }
+
+    .kepanjangan {
+        font-size: 0.9em;
+    }
+
+    .info {
+        margin-bottom: 10px;
+    }
+
+    .button {
+        margin: 10px auto;
+        padding: 8px;
+        max-width: 160px;
+    }
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Seminar KRISC UMI</title>
+    <link rel="stylesheet" href="public.css">
+    <script>
+        function startTimer() {
+            const countDownDate = new Date("2025-10-10T09:00:00").getTime();
+            const x = setInterval(function() {
+                const now = new Date().getTime();
+                const distance = countDownDate - now;
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                document.getElementById("timer").innerHTML = 
+                    "<span>" + days + " Hari</span>" +
+                    "<span>" + hours + " Jam</span>" +
+                    "<span>" + minutes + " Menit</span>" +
+                    "<span>" + seconds + " Detik</span>";
+                if (distance < 0) {
+                    clearInterval(x);
+                    document.getElementById("timer").innerHTML = "Seminar Telah Berlangsung!";
+                }
+            }, 1000);
+        }
+    </script>
+</head>
+<body onload="startTimer()">
+    <div class="container">
+        <section id="ajakan">
+            <h1>Selamat Datang di Seminar KRISC UMI</h1>
+            <p>Kami mengundang mahasiswa Universitas Muslim Indonesia (UMI) untuk bergabung dalam Seminar Kesatuan Reaksi Intelektual Study Club (KRISC) Universitas Muslim Indonesia (UMI). Acara ini akan membahas mengenai “Panggung Bebas Ekspresi” tema Semangat Integrasi dalam Membangun Literasi. Jangan lewatkan kesempatan untuk belajar dari para ahli dan berjejaring dengan komunitas mahasiswa!</p>
+        </section>
+        <section id="galeri">
+            <h2>Galeri</h2>
+            <div class="galeri-grid">
+                <img src="images/foto1.jpg" alt="Foto Seminar 1">
+                <img src="images/foto2.jpg" alt="Foto Seminar 2">
+                <img src="images/foto3.jpg" alt="Foto Seminar 3">
+                <img src="images/foto4.jpg" alt="Foto Seminar 4">
+            </div>
+        </section>
+        <section id="jadwal">
+            <h2>Jadwal Seminar</h2>
+            <p>Waktu: 10 Oktober 2025, 09:00 WITA</p>
+            <div id="timer"></div>
+        </section>
+        <section id="agenda">
+            <h2>Agenda Acara</h2>
+            <p>Berikut adalah agenda lengkap seminar KRISC UMI dengan tema “Panggung Bebas Ekspresi” dan fokus pada Semangat Integrasi dalam Membangun Literasi Hukum:</p>
+            <ul>
+                <li>09:00 - 09:30: Pembukaan dan Sambutan dari Ketua Himpunan KRISC</li>
+                <li>09:30 - 10:30: Sesi 1: Pengantar tentang Kebebasan Ekspresi dalam Hukum Indonesia</li>
+                <li>10:30 - 11:00: Istirahat dan Coffee Break</li>
+                <li>11:00 - 12:00: Sesi 2: Diskusi Integrasi Hukum dan Literasi Masyarakat</li>
+                <li>12:00 - 13:00: Makan Siang</li>
+                <li>13:00 - 14:00: Sesi 3: Workshop Membangun Literasi Hukum melalui Panggung Bebas</li>
+                <li>14:00 - 15:00: Diskusi Panel tentang Semangat Integrasi dalam Hukum</li>
+                <li>15:00 - 15:30: Penutupan dan Foto Bersama</li>
+            </ul>
+            <p>Agenda ini dirancang untuk memberikan pengalaman belajar yang mendalam dan interaktif bagi mahasiswa hukum UMI.</p>
+        </section>
+        <section id="speaker">
+            <h2>Pembicara Tamu</h2>
+            <p>Seminar ini akan menampilkan pembicara ahli dari bidang hukum:</p>
+            <div class="speaker-list">
+                <div class="speaker">
+                    <h3>Prof. Dr. H. Askari Razak, S.H., M.H.</h3>
+                    <p>Koordinator Program Pascasarjana Magister Ilmu Hukum FH UMI, pakar Hukum Publik dan Privat Islami. Akan membahas kebebasan ekspresi dalam konteks hukum Indonesia.</p>
+                </div>
+                <div class="speaker">
+                    <h3>Dr. Hj. A. Asriati, S.H., M.H.</h3>
+                    <p>Dosen Senior Fakultas Hukum UMI, spesialis Hukum Tata Negara dan Konstitusi. Akan berbagi pengalaman tentang integrasi hukum dalam membangun literasi masyarakat.</p>
+                </div>
+                <div class="speaker">
+                    <h3>Dr. Muhammad Sabir, S.H., M.H.</h3>
+                    <p>Dosen Fakultas Hukum UMI, pakar Hukum Pidana dan Literasi Hukum. Akan memberikan workshop praktis tentang panggung bebas ekspresi di ranah hukum.</p>
+                </div>
+            </div>
+        </section>
+        <section id="sponsor">
+            <h2>Sponsor dan Mitra</h2>
+            <p>Terima kasih kepada sponsor dan mitra kami yang mendukung acara ini:</p>
+            <ul>
+                <li>Firma Hukum Makassar - Penyedia dukungan hukum dan konsultasi.</li>
+                <li>Bank Syariah Indonesia - Dukungan finansial untuk acara mahasiswa.</li>
+                <li>Asosiasi Mahasiswa Hukum Indonesia - Mitra kolaborasi literasi hukum.</li>
+                <li>Fakultas Hukum UMI - Kolaborasi akademik dan riset.</li>
+            </ul>
+            <p>Dukungan mereka memungkinkan kami menyelenggarakan seminar ini secara gratis untuk mahasiswa UMI.</p>
+        </section>
+        <section id="faq">
+            <h2>Pertanyaan Umum (FAQ)</h2>
+            <p>Berikut adalah beberapa pertanyaan umum tentang seminar:</p>
+            <dl>
+                <dt>Siapa yang boleh mengikuti seminar ini?</dt>
+                <dd>Seminar ini khusus untuk mahasiswa Universitas Muslim Indonesia (UMI).</dd>
+                <dt>Apakah seminar ini gratis?</dt>
+                <dd>Ya, seminar ini gratis untuk mahasiswa UMI yang mendaftar.</dd>
+                <dt>Apakah ada sertifikat?</dt>
+                <dd>Ya, sertifikat partisipasi diberikan kepada mahasiswa UMI yang hadir penuh.</dd>
+                <dt>Bagaimana cara mendaftar?</dt>
+                <dd>Klik tombol "Mendaftar" di bawah dan isi form data diri Anda, termasuk NIM, angkatan, dan kelas.</dd>
+                <dt>Apakah ada kuota peserta?</dt>
+                <dd>Ya, kuota terbatas 100 orang. Daftar segera!</dd>
+                <dt>Apakah acara ini online atau offline?</dt>
+                <dd>Acara ini offline di Universitas Muslim Indonesia (UMI).</dd>
+            </dl>
+        </section>
+        <section id="maps">
+            <h2>Lokasi</h2>
+            <p>Seminar akan berlangsung di Aula Utama, Universitas Muslim Indonesia, Makassar.</p>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3973.842!2d119.4451856!3d-5.1373641!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dbefd33f2d89a33%3A0x340d39ff542f7fef!2sUniversitas%20Muslim%20Indonesia!5e0!3m2!1sid!2sid!16s%2Fg%2F1tjry4_8?entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <noscript>
+                    <p>Enable JavaScript to see Google Maps. Lihat lokasi di <a href="https://www.google.com/maps/place/Universitas+Muslim+Indonesia/@-5.1373641,119.4451856,791m/data=!3m1!1e3!4m6!3m5!1s0x2dbefd33f2d89a33:0x340d39ff542f7fef!8m2!3d-5.1373641!4d119.4477605!16s%2Fg%2F1tjry4_8?entry=ttu&g_ep=EgoyMDI1MDkyNC4wIKXMDSoASAFQAw%3D%3D" target="_blank">Google Maps</a>.</p>
+                </noscript>
+            </div>
+        </section>
+        <section id="about">
+            <h2>Tentang KRISC</h2>
+            <p>KRISC adalah Kesatuan Reaksi Intelektual Study Club, Organisasi mahasiswa Fakultas Hukum Universitas Muslim Indonesia (UMI). Kami fokus pada studi intelektual, reaksi kesatuan terhadap isu hukum, dan pengembangan literasi hukum melalui diskusi, seminar, dan kolaborasi antar mahasiswa hukum untuk mendorong pemahaman mendalam tentang hukum dan integrasi masyarakat.</p>
+        </section>
+        <section id="daftar">
+            <h2>Daftar Sekarang</h2>
+            <a href="daftar.html" class="button">Mendaftar</a>
+        </section>
+        <section id="footer">
+            <p>Dibuat oleh <a href="https://instagram.com/invita.design_">invita.design_</a></p>
+            <p>Hubungi WA: <a href="https://wa.me/+6282271187788">082271187788</a></p>
+        </section>
+    </div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran Seminar KRISC UMI</title>
+    <link rel="stylesheet" href="public.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Isi Data Pendaftaran</h1>
+        <form id="registerForm">
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" required>
+            <label for="angkatan">Angkatan:</label>
+            <input type="text" id="angkatan" name="angkatan" required>
+            <label for="kelas">Kelas:</label>
+            <input type="text" id="kelas" name="kelas" required>
+            <label for="nim">NIM:</label>
+            <input type="text" id="nim" name="nim" required>
+            <button type="submit">Simpan</button>
+        </form>
+        <a href="undangan.html" class="button">Kembali</a>
+        <p id="error" style="color: #ffcc00;"></p>
+    </div>
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const data = {
+                nama: formData.get('nama'),
+                angkatan: formData.get('angkatan'),
+                kelas: formData.get('kelas'),
+                nim: formData.get('nim')
+            };
+
+            try {
+                const response = await fetch('/api/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                const result = await response.json();
+                if (response.ok) {
+                    window.location.href = 'success.html';
+                } else {
+                    document.getElementById('error').textContent = result.error || 'Semua field harus diisi!';
+                }
+            } catch (error) {
+                document.getElementById('error').textContent = 'Terjadi kesalahan, coba lagi!';
+            }
+        });
+    </script>
+</body>
+</html>
